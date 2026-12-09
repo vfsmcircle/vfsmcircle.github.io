@@ -106,6 +106,8 @@
     renderGallery();
   }
   const brand = content.brand || {};
+  if (safeURL(brand.vfsmLogo)) document.querySelectorAll('[data-vfsm-logo]').forEach(el => { el.src = safeURL(brand.vfsmLogo); });
+  if (safeURL(brand.canovaIcon)) document.querySelectorAll('[data-canova-icon]').forEach(el => { el.src = safeURL(brand.canovaIcon); });
   if (safeURL(brand.canovaLogo)) document.querySelectorAll('[data-canova-wordmark]').forEach(el => { el.innerHTML = '<img src="'+escape(safeURL(brand.canovaLogo))+'" alt="CANova" style="max-width:360px;max-height:120px;object-fit:contain">'; });
   if (safeURL(brand.canovaIcon)) document.querySelectorAll('.tiny-symbol').forEach(el => { el.innerHTML = '<img src="'+escape(safeURL(brand.canovaIcon))+'" alt="">'; });
   if (safeURL(brand.productImage)) document.querySelectorAll('[data-product-image]').forEach(el => { el.innerHTML = '<img src="'+escape(safeURL(brand.productImage))+'" alt="'+escape(brand.productImageAlt || 'CANova hardware')+'">'; el.style.borderStyle = 'solid'; });

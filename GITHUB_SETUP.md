@@ -4,7 +4,7 @@ These steps use the account **vfsmcircle**. The recommended short address is **h
 
 ## Upload the prepared website
 
-1. Extract `VFSM_Website_Fix.zip` on your computer.
+1. Extract `VFSM_Branding_Update.zip` on your computer.
 2. Open your GitHub repository and select **Add file → Upload files**.
 3. Drag the extracted **contents** into the upload area, including `index.html`, the other HTML files, `style.css`, `app.js`, `en.js`, and all bundled font files. Do not upload only the ZIP or an extra outer folder.
 4. Use the commit message `Add VFSM website preview` and select **Commit changes**.
@@ -14,7 +14,7 @@ The included README may replace the initial placeholder README. All included fil
 
 ## Repair an existing upload
 
-If files were previously uploaded without their folders, extract `VFSM_Website_Fix.zip`, select **all files inside it**, and upload them to the repository root through **Add file → Upload files**. Commit the changes. Existing files are updated in place. This flat package does not require any subfolders. Keep the existing Pages setting (`main` / `root`); no reconfiguration is needed.
+If files were previously uploaded without their folders, extract `VFSM_Branding_Update.zip`, select **all files inside it**, and upload them to the repository root through **Add file → Upload files**. Commit the changes. Existing files are updated in place. This flat package does not require any subfolders. Keep the existing Pages setting (`main` / `root`); no reconfiguration is needed.
 
 ## Enable Pages
 

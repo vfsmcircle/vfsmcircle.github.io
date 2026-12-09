@@ -28,7 +28,7 @@ The site is English-only. Content is grouped in `en.js` to allow a future langua
 - Base and Advanced edition differences describe a release plan only.
 - No numerical performance claim is published without test conditions and evidence.
 - The headlamp result and other bench notes are attributed to VFSM reports, with raw evidence pending.
-- Official CANova logos, product photos, screenshots, clips, individual LinkedIn lesson URLs, and a group contact email are pending.
+- The original VFSM emblem and CANova app icon are included. Hardware photos, software screenshots, clips, individual LinkedIn lesson URLs, a separate CANova wordmark, and a group contact email are pending.
 - The supplied private book and member certificates are not distributed.
 - The ASIL dashboard is presented only as an ongoing project; there is no assessment calculator in this site.
 

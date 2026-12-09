@@ -31,7 +31,7 @@ productImage: 'canova-hardware.webp',
 productImageAlt: 'CANova single-channel USB-to-CAN interface in its enclosure'
 ```
 
-The supplied VFSM emblem is `vfsm-logo.webp`; the supplied CANova app icon is `canova-app-icon.webp`. Both preserve the original uploaded bytes. `brand.vfsmLogo` and `brand.canovaIcon` point to them. The separate `canovaLogo` wordmark and `productImage` fields remain empty. The CANova page currently shows the app icon, not a hardware photograph.
+VFSM ENGINEERING is styled as text using the bundled Open Sans Extra Bold Italic font. The original image emblem is not displayed. The supplied CANova app icon is `canova-app-icon.webp`; `brand.canovaIcon` points to it. The separate `canovaLogo` wordmark and `productImage` fields remain empty. The CANova page currently shows the app icon, not a hardware photograph.
 
 ## Videos
 

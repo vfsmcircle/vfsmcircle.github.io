@@ -6,7 +6,7 @@ window.VFSM_CONTENT = {
     linkedin: 'https://www.linkedin.com/groups/19287020/',
     github: 'https://github.com/vfsmcircle',
     contactEmail: '',
-    vfsmLogo: 'vfsm-logo.webp',
+    vfsmLogo: '',
     canovaLogo: '',
     canovaIcon: 'canova-app-icon.webp',
     productImage: '',

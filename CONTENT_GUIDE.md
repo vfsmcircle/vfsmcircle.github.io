@@ -4,7 +4,7 @@ The website uses plain HTML, CSS, and JavaScript. All displayed content is Engli
 
 ## LinkedIn learning resources
 
-Edit the `resources` array in `content/en.js`. Add one entry for each approved public lesson link:
+Edit the `resources` array in `en.js`. Add one entry for each approved public lesson link:
 
 ```js
 {
@@ -22,12 +22,12 @@ Replace the example URL with the full real lesson URL. Supported categories are 
 
 ## Original CANova branding
 
-Place provided assets in `assets/media/` using simple filenames, and update `brand` in `content/en.js`:
+Place provided assets beside `index.html` using simple filenames, and update `brand` in `en.js`:
 
 ```js
-canovaLogo: 'assets/media/canova-logo.png',
-canovaIcon: 'assets/media/canova-icon.png',
-productImage: 'assets/media/canova-hardware.webp',
+canovaLogo: 'canova-logo.png',
+canovaIcon: 'canova-icon.png',
+productImage: 'canova-hardware.webp',
 productImageAlt: 'CANova single-channel USB-to-CAN interface in its enclosure'
 ```
 
@@ -35,7 +35,7 @@ These fields are intentionally empty until the original files are supplied. The 
 
 ## Videos
 
-Add an item to `videos` in `content/en.js`. Use a public source link for longer videos, or a small MP4 file in `assets/media/`:
+Add an item to `videos` in `en.js`. Use a public source link for longer videos, or a small MP4 file beside `index.html`:
 
 ```js
 {
@@ -44,21 +44,21 @@ Add an item to `videos` in `content/en.js`. Use a public source link for longer 
   description: 'What the clip actually demonstrates and its relevant conditions.',
   src: '',
   url: 'https://www.linkedin.com/…',
-  poster: 'assets/media/demo-poster.webp'
+  poster: 'demo-poster.webp'
 }
 ```
 
-Use `src: 'assets/media/demo.mp4'` for native playback. Empty arrays show explicit unpublished-media placeholders, never a fake playable demo.
+Use `src: 'demo.mp4'` for native playback. Empty arrays show explicit unpublished-media placeholders, never a fake playable demo.
 
 ## Gallery
 
-Add entries to `gallery` in `content/en.js`:
+Add entries to `gallery` in `en.js`:
 
 ```js
 {
   title: 'Exact image title',
   category: 'Hardware',
-  src: 'assets/media/product-front.webp',
+  src: 'product-front.webp',
   alt: 'Specific accessible description of the image',
   caption: 'Accurate context, with test conditions where relevant.'
 }

@@ -5,7 +5,7 @@
   function safeURL(value) {
     if (!value || /[\x00-\x1f]/.test(value)) return '';
     if (/^https:\/\//i.test(value)) return value;
-    if (/^(assets|content)\/[a-z0-9_./-]+$/i.test(value) && !value.includes('..')) return value;
+    if (/^[a-z0-9_][a-z0-9_./-]*$/i.test(value) && !value.includes('..')) return value;
     return '';
   }
   const paths = {

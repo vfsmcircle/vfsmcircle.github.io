@@ -1,16 +1,20 @@
 # Publish VFSM on GitHub Pages
 
-These steps use the account **vfsmcircle**. The screenshot supplied during setup shows the repository **vfsm-tech.github.io**. This is a project repository, not a custom domain.
+These steps use the account **vfsmcircle**. The recommended short address is **https://vfsmcircle.github.io/**. To use it, rename the repository to exactly **vfsmcircle.github.io** in **Settings → General → Repository name → Rename**. This changes the GitHub address, not the displayed VFSM Engineering name. The original screenshot showed `vfsm-tech.github.io`; the prepared website works with either name.
 
 ## Upload the prepared website
 
-1. Extract `VFSM_Website_Starter.zip` on your computer.
+1. Extract `VFSM_Website_Fix.zip` on your computer.
 2. Open your GitHub repository and select **Add file → Upload files**.
-3. Drag the extracted **contents** into the upload area, including `index.html`, the other HTML files, and the `assets` and `content` folders. Do not upload only the ZIP or an extra outer folder.
+3. Drag the extracted **contents** into the upload area, including `index.html`, the other HTML files, `style.css`, `app.js`, `en.js`, and all bundled font files. Do not upload only the ZIP or an extra outer folder.
 4. Use the commit message `Add VFSM website preview` and select **Commit changes**.
 5. Confirm that `index.html` is at the repository root, alongside `README.md`.
 
 The included README may replace the initial placeholder README. All included files belong to the website; the package contains no CANova application source or firmware.
+
+## Repair an existing upload
+
+If files were previously uploaded without their folders, extract `VFSM_Website_Fix.zip`, select **all files inside it**, and upload them to the repository root through **Add file → Upload files**. Commit the changes. Existing files are updated in place. This flat package does not require any subfolders. Keep the existing Pages setting (`main` / `root`); no reconfiguration is needed.
 
 ## Enable Pages
 
@@ -20,9 +24,9 @@ The included README may replace the initial placeholder README. All included fil
 4. Choose branch **main** and folder **/(root)**, then select **Save**.
 5. Wait for the Pages deployment to finish. The Actions tab shows the deployment status; the Pages settings will display **Visit site** when ready.
 
-With the repository name shown in your screenshot, the expected project URL is:
+After renaming the repository to `vfsmcircle.github.io`, the expected account-site URL is:
 
-`https://vfsmcircle.github.io/vfsm-tech.github.io/`
+`https://vfsmcircle.github.io/`
 
 This is the expected URL after a successful deployment, not a claim that it is already live.
 
@@ -42,7 +46,7 @@ A domain you own, such as a chosen `.com` or `.tech` domain, can be connected to
 
 ## Update the site
 
-Edit the relevant HTML page for fixed wording. Edit `content/en.js` for LinkedIn resources, video/gallery entries, and product assets. Commit your edits to `main`; Pages will publish that branch again.
+Edit the relevant HTML page for fixed wording. Edit `en.js` for LinkedIn resources, video/gallery entries, and product assets. Commit your edits to `main`; Pages will publish that branch again.
 
 For regular updates on Windows, GitHub Desktop can clone this same website repository. Copy changes into that clone, review them, commit, and push. Keep the commercial CANova and firmware repositories separate.
 

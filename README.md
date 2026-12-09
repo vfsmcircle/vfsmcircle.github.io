@@ -7,12 +7,12 @@ This repository contains **website files only**. CANova application source, firm
 ## Preview and GitHub delivery
 
 - This folder is the complete static site. Open `index.html` locally, or serve this folder with a static server.
-- No build step, package installation, API key, backend, or database is required.
-- Upload this folder’s contents to the root of the website repository.
+- No build step, package installation, API key, backend, or database is required. All deployable files are in one folder to support GitHub web uploads without nested-folder handling.
+- Upload all files in this folder to the root of the website repository.
 - `GITHUB_SETUP.md` explains GitHub Pages setup and future editing.
 - `CONTENT_GUIDE.md` explains how to add LinkedIn resources, real media, product branding, and a contact email.
 
-The site is English-only. Content is grouped in `content/en.js` to allow a future language layer. Pages declare `lang="en"` and `dir="ltr"`.
+The site is English-only. Content is grouped in `en.js` to allow a future language layer. Pages declare `lang="en"` and `dir="ltr"`.
 
 ## What is implemented
 

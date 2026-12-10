@@ -9,8 +9,8 @@ window.VFSM_CONTENT = {
     vfsmLogo: '',
     canovaLogo: '',
     canovaIcon: 'canova-app-icon.webp',
-   productImage: 'canova-case.jpg',
-productImageAlt: 'CANova interface enclosure'''
+ productImage: 'canova-case.png',
+productImageAlt: 'CANova interface enclosure'
   },
   resources: [
     {

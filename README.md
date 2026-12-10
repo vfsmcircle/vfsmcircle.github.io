@@ -6,13 +6,14 @@ This repository contains **website files only**. CANova application source, firm
 
 ## Preview and GitHub delivery
 
-- This folder is the complete static site. Open `index.html` locally, or serve this folder with a static server.
+- `dist/` is the complete static site. Open `dist/index.html` locally, or serve this folder with a static server.
 - No build step, package installation, API key, backend, or database is required. All deployable files are in one folder to support GitHub web uploads without nested-folder handling.
-- Upload all files in this folder to the root of the website repository.
+- `release/VFSM_Light_Design_Update.zip` is the GitHub-ready distribution. Extract it and upload its contents to the root of the website repository.
 - `GITHUB_SETUP.md` explains GitHub Pages setup and future editing.
+- `DESIGN_NOTES.md` records the light-theme rationale and its research limits.
 - `CONTENT_GUIDE.md` explains how to add LinkedIn resources, real media, product branding, and a contact email.
 
-The site is English-only. Content is grouped in `en.js` to allow a future language layer. Pages declare `lang="en"` and `dir="ltr"`.
+The site is English-only. Content is grouped in `dist/en.js` to allow a future language layer. Pages declare `lang="en"` and `dir="ltr"`.
 
 ## What is implemented
 
@@ -20,6 +21,7 @@ The site is English-only. Content is grouped in `en.js` to allow a future langua
 - Mobile navigation, learning topic filters and search, gallery filtering, native media playback and image dialog support.
 - An explicitly labeled synthetic CAN traffic illustration.
 - All paths are relative, so the site works at a GitHub project path or a custom domain.
+- A light reading theme with white and blue-gray surfaces, navy text, blue primary actions, and teal accents.
 - No external JavaScript or font CDN; Open Sans is bundled with its license.
 
 ## Content status

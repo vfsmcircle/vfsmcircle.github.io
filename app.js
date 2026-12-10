@@ -33,7 +33,7 @@
     const active = this.dataset.demoState === 'active';
     document.querySelectorAll('[data-demo-state]').forEach(b => b.setAttribute('aria-pressed', String(b === this)));
     document.querySelectorAll('[data-demo-byte]').forEach(byte => { byte.textContent = active ? '01' : '00'; byte.classList.toggle('changed', active); });
-    document.querySelector('#demo-result').textContent = active ? '1 illustrative byte change' : 'No change selected';
+    document.querySelector('#demo-result').textContent = active ? 'ID 0x123 · first byte: 00 → 01 (synthetic)' : 'Select Function active to reveal a change.';
   }));
   function resourceArt(kind) {
     if (kind === 'compare') return '<svg viewBox="0 0 330 140" fill="none" aria-hidden="true"><rect x="40" y="40" width="95" height="65" rx="5" stroke="#5f7fab"/><rect x="194" y="40" width="95" height="65" rx="5" stroke="#5f7fab"/><path d="M57 57h58m-58 15h44m-44 15h52m117-30h58m-58 15h44m-44 15h52M135 73h59" stroke="#6d91b5"/><rect x="226" y="65" width="35" height="13" rx="2" fill="#78c7c3"/></svg>';

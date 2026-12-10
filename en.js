@@ -26,3 +26,4 @@ productImageAlt: 'CANova interface enclosure'''
   videos: [],
   gallery: []
 };
+
